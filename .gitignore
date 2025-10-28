@@ -1,0 +1,9 @@
+# Binaries
+advent-solver
+advent-of-context
+
+# Test coverage
+*.out
+
+# Log files
+/tmp/glog
